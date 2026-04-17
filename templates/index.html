@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Chat Bot</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background: linear-gradient(135deg, #0f172a, #1e293b);
+            color: white;
+        }
+
+        .container {
+            max-width: 700px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        #chat {
+            height: 500px;
+            overflow-y: auto;
+            background: rgba(255,255,255,0.05);
+            padding: 15px;
+            border-radius: 10px;
+        }
+
+        .msg {
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 10px;
+            max-width: 80%;
+        }
+
+        .user {
+            background: #2563eb;
+            margin-left: auto;
+            text-align: right;
+        }
+
+        .bot {
+            background: #16a34a;
+            margin-right: auto;
+        }
+
+        .input-box {
+            display: flex;
+            margin-top: 10px;
+        }
+
+        input {
+            flex: 1;
+            padding: 10px;
+            border-radius: 5px;
+            border: none;
+        }
+
+        button {
+            padding: 10px;
+            margin-left: 10px;
+            background: #f59e0b;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #d97706;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>🎓META Guide</h1>
+
+    <div id="chat"></div>
+    <button onclick="clearChat()">🗑 Очистить</button>
+
+    
+     <div class="input-box">
+    <input id="question" placeholder="Напиши вопрос...">
+    <button onclick="send()">Send</button>
+</div>
+</div>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>
